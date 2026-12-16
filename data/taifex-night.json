@@ -1,12 +1,12 @@
 {
-  "targetDate": "2026-12-15",
-  "dayDate": "2026-12-14",
-  "nightEnd": "2026-12-15T05:00:00+08:00",
+  "targetDate": "2026-12-16",
+  "dayDate": "2026-12-15",
+  "nightEnd": "2026-12-16T05:00:00+08:00",
   "contractMonth": "202612",
-  "dayVolume": 177449,
-  "nightVolume": 39609,
-  "settlement": 37104,
-  "nightClose": 36630,
-  "nightChange": -474,
-  "foreignNet": -199
+  "dayVolume": 159236,
+  "nightVolume": 37415,
+  "settlement": 35984,
+  "nightClose": 35788,
+  "nightChange": -196,
+  "foreignNet": -106
 }
